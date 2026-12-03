@@ -1,0 +1,333 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Aura Gang | Rewards & Offers</title>
+
+  <meta name="description" content="Discover exciting rewards and exclusive campaigns with Aura Gang.">
+  <meta name="theme-color" content="#090711">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="favicon.png">
+
+  <!-- App Manifest -->
+  <link rel="manifest" href="manifest.json">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="popup.css">
+</head>
+
+<body>
+
+  <!-- Background Effects -->
+  <div class="background-effects">
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+    <div class="ambient ambient-three"></div>
+  </div>
+
+  <main class="main-container">
+
+    <!-- Header -->
+    <header class="header">
+      <a href="#" class="brand">
+        <img src="logo.png" alt="Aura Gang Logo" class="brand-logo">
+
+        <span class="brand-name">
+          ʟ - ᴀᴜʀᴀ ɢᴀɴɢ 🜲
+        </span>
+      </a>
+
+      <div class="header-status">
+        <span class="status-dot"></span>
+        REWARD HUB
+      </div>
+    </header>
+
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+
+      <div class="hero-content">
+
+        <div class="hero-label">
+          <span class="label-dot"></span>
+          WELCOME TO AURA GANG
+        </div>
+
+        <h1 class="hero-title">
+          Rewards that
+          <span class="gradient-text">feel different.</span>
+        </h1>
+
+        <p class="hero-description">
+          Discover exciting rewards, exclusive campaigns
+          and experience a better way to claim your rewards.
+        </p>
+
+        <!-- Statistics -->
+        <div class="stats-container">
+
+          <div class="stat-item">
+            <h2>3M+</h2>
+            <p>Users</p>
+          </div>
+
+          <div class="stat-divider"></div>
+
+          <div class="stat-item">
+            <h2>24/7</h2>
+            <p>Online Access</p>
+          </div>
+
+        </div>
+
+        <!-- Hero Buttons -->
+        <div class="hero-actions">
+
+          <a href="#featured-reward" class="primary-button" id="exploreButton">
+            Explore Rewards
+            <span class="button-arrow">↗</span>
+          </a>
+
+          <a href="#campaign-details" class="secondary-button">
+            View Campaign Details
+          </a>
+
+        </div>
+
+        <div class="trust-note">
+          <span>✦</span>
+          Explore campaigns and check their official terms.
+        </div>
+
+      </div>
+
+
+      <!-- Hero Artwork -->
+      <div class="hero-visual">
+
+        <div class="orbital orbital-one"></div>
+        <div class="orbital orbital-two"></div>
+        <div class="orbital orbital-three"></div>
+
+        <div class="floating-orb">
+          <div class="orb-inner">
+            <img
+              src="hero.png"
+              alt="Aura Gang Artwork"
+              class="hero-artwork"
+            >
+          </div>
+        </div>
+
+        <div class="floating-particle particle-one"></div>
+        <div class="floating-particle particle-two"></div>
+        <div class="floating-particle particle-three"></div>
+
+        <div class="visual-caption">
+          <span class="caption-line"></span>
+          AURA EXPERIENCE
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- Featured Reward -->
+    <section class="featured-section" id="featured-reward">
+
+      <div class="section-heading">
+
+        <div>
+          <span class="section-label">HANDPICKED FOR YOU</span>
+          <h2>Featured Campaign</h2>
+        </div>
+
+        <div class="featured-indicator">
+          <span class="status-dot"></span>
+          FEATURED
+        </div>
+
+      </div>
+
+
+      <!-- Campaign Card -->
+      <div class="reward-card" id="campaign-details">
+
+        <div class="reward-card-content">
+
+          <div class="reward-icon">
+            ✦
+          </div>
+
+          <div class="reward-information">
+
+            <span class="reward-category">
+              AMAZON PAY REWARDS
+            </span>
+
+            <h3>Amazon Pay Gift Cards</h3>
+
+            <p>Revenant × Pine Labs</p>
+
+          </div>
+
+        </div>
+
+
+        <div class="reward-card-action">
+
+          <a href="#" class="claim-button" id="claimButton">
+            Claim Your Reward
+            <span class="button-arrow">↗</span>
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+
+      <div class="footer-brand">
+        ʟ - ᴀᴜʀᴀ ɢᴀɴɢ 🜲
+      </div>
+
+      <p>A different experience. A different aura.</p>
+
+      <span class="copyright">
+        © <span id="currentYear">2026</span> Aura Gang. All rights reserved.
+      </span>
+
+    </footer>
+
+  </main>
+
+
+  <!-- Community Popup -->
+  <div
+    class="popup-overlay"
+    id="communityPopup"
+    aria-hidden="true"
+  >
+
+    <div class="popup-backdrop"></div>
+
+    <div
+      class="popup-container"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="popupTitle"
+    >
+
+      <button
+        type="button"
+        class="popup-close"
+        id="popupClose"
+        aria-label="Close popup"
+      >
+        ×
+      </button>
+
+      <div class="popup-content">
+
+        <div class="popup-icon">
+          ✦
+        </div>
+
+        <span class="popup-label">
+          JOIN THE COMMUNITY
+        </span>
+
+        <h2 id="popupTitle">
+          Stay Connected
+        </h2>
+
+        <p>
+          Connect with Aura Gang and stay updated
+          with the latest rewards and campaigns.
+        </p>
+
+
+        <!-- WhatsApp -->
+        <a
+          href="https://chat.whatsapp.com/J03gquESyHe4MVMhbOL6Bq?s=cl&p=a&iam=2"
+          class="social-button whatsapp-button"
+          id="whatsappButton"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span class="social-icon">◉</span>
+          <span>Join WhatsApp</span>
+          <span class="social-arrow">↗</span>
+        </a>
+
+
+        <!-- Telegram -->
+        <a
+          href="https://t.me/+7HpLlgMG-nE0OTk1"
+          class="social-button telegram-button"
+          id="telegramButton"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span class="social-icon">➤</span>
+          <span>Join Telegram</span>
+          <span class="social-arrow">↗</span>
+        </a>
+
+
+        <!-- Countdown -->
+        <div class="popup-timer">
+
+          <p>
+            This popup closes in
+            <strong id="countdown">30</strong> seconds
+          </p>
+
+          <div class="timer-track">
+            <div
+              class="timer-progress"
+              id="timerProgress"
+            ></div>
+          </div>
+
+        </div>
+
+
+        <button
+          type="button"
+          class="popup-dismiss"
+          id="popupDismiss"
+        >
+          Maybe later
+        </button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <!-- JavaScript -->
+  <script src="main.js"></script>
+  <script src="popup.js"></script>
+
+</body>
+</html>

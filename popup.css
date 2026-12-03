@@ -1,0 +1,271 @@
+
+/* =================================
+   L - AURA GANG | COMMUNITY POPUP
+================================= */
+
+.popup-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: none;
+  place-items: center;
+  padding: 20px;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.popup-overlay.is-visible {
+  display: grid;
+  opacity: 1;
+  visibility: visible;
+}
+
+.popup-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(5, 5, 12, 0.72);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.popup-container {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 390px;
+  padding: 30px 24px 22px;
+  overflow: hidden;
+  text-align: center;
+  color: #fff;
+  background:
+    linear-gradient(
+      145deg,
+      rgba(255, 255, 255, 0.12),
+      rgba(255, 255, 255, 0.035)
+    );
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 25px;
+  box-shadow:
+    0 25px 80px rgba(0, 0, 0, 0.55),
+    inset 0 1px 0 rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(25px);
+  -webkit-backdrop-filter: blur(25px);
+  animation: auraPopupEnter 0.45s ease both;
+}
+
+.popup-container::before {
+  content: "";
+  position: absolute;
+  top: -100px;
+  left: 50%;
+  width: 220px;
+  height: 220px;
+  transform: translateX(-50%);
+  background: rgba(151, 91, 255, 0.22);
+  filter: blur(65px);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.popup-close {
+  position: absolute;
+  top: 13px;
+  right: 15px;
+  z-index: 2;
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 23px;
+  line-height: 1;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 50%;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.popup-close:hover {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.18);
+  transform: rotate(90deg);
+}
+
+.popup-content {
+  position: relative;
+  z-index: 1;
+}
+
+.popup-icon {
+  width: 62px;
+  height: 62px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 17px;
+  font-size: 29px;
+  color: #d9c3ff;
+  background: rgba(157, 105, 255, 0.14);
+  border: 1px solid rgba(191, 151, 255, 0.3);
+  border-radius: 20px;
+  box-shadow: 0 0 35px rgba(151, 91, 255, 0.15);
+}
+
+.popup-label {
+  margin-bottom: 9px;
+  color: #c4a4ff;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.popup-content h2 {
+  margin: 0 0 10px;
+  color: #fff;
+  font-size: 25px;
+  font-weight: 700;
+  letter-spacing: -0.8px;
+}
+
+.popup-content p {
+  max-width: 290px;
+  margin: 0 auto 23px;
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.social-button {
+  width: 100%;
+  min-height: 51px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 11px;
+  padding: 0 16px;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 14px;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.social-button:hover {
+  transform: translateY(-2px);
+}
+
+.whatsapp-button {
+  background: rgba(37, 211, 102, 0.13);
+  border-color: rgba(37, 211, 102, 0.25);
+}
+
+.whatsapp-button:hover {
+  background: rgba(37, 211, 102, 0.22);
+}
+
+.telegram-button {
+  background: rgba(35, 158, 225, 0.13);
+  border-color: rgba(35, 158, 225, 0.25);
+}
+
+.telegram-button:hover {
+  background: rgba(35, 158, 225, 0.22);
+}
+
+.social-icon {
+  margin-right: auto;
+  font-size: 19px;
+}
+
+.social-arrow {
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 18px;
+}
+
+.popup-timer {
+  margin-top: 23px;
+}
+
+.popup-timer p {
+  margin: 0 0 9px;
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 11px;
+}
+
+.popup-timer strong {
+  color: #d9c3ff;
+  font-variant-numeric: tabular-nums;
+}
+
+.timer-track {
+  width: 100%;
+  height: 4px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+}
+
+.timer-progress {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, #9b70ff, #d5a5ff);
+  border-radius: inherit;
+  transition: width 1s linear;
+}
+
+.popup-dismiss {
+  margin-top: 17px;
+  padding: 7px 12px;
+  color: rgba(255, 255, 255, 0.48);
+  font-size: 11px;
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.popup-dismiss:hover {
+  color: #fff;
+}
+
+@keyframes auraPopupEnter {
+  from {
+    opacity: 0;
+    transform: translateY(18px) scale(0.96);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@media (max-width: 420px) {
+  .popup-container {
+    max-width: 350px;
+    padding: 27px 19px 19px;
+  }
+
+  .popup-content h2 {
+    font-size: 23px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .popup-container {
+    animation: none;
+  }
+
+  .popup-overlay,
+  .social-button,
+  .popup-close,
+  .timer-progress {
+    transition: none;
+  }
+}
